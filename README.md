@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[16 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[21 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 157 apps and tools. Click a category to open it.
+All 162 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,11 +318,12 @@ All 157 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (16)
+### 📱 Android apps (21)
 
 <details>
-<summary><b>Health &amp; Habits</b> (2)</summary>
+<summary><b>Health &amp; Habits</b> (3)</summary>
 
+- **[Daily Habit Streaks](https://turhe123.github.io/daily-habit-streaks/)**: Tick off your daily habits and watch your streak grow, with no account and no limit.
 - **[Daily Pill Reminder](https://turhe123.github.io/daily-pill-reminder/)**: Set daily medicine times, get a notification, and tick off each dose, all offline.
 - **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**: Tap to log each glass, see today's total against your goal, and get gentle reminders without ads.
 
@@ -338,8 +339,9 @@ All 157 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Timers &amp; Clocks</b> (4)</summary>
+<summary><b>Timers &amp; Clocks</b> (5)</summary>
 
+- **[Days Until Event](https://turhe123.github.io/days-until-event/)**: Add events like holidays or birthdays and see how many days are left, with no ads.
 - **[Kitchen Timers](https://turhe123.github.io/multi-kitchen-timers/)**: Run several named countdown timers at once and get an alert when each one finishes.
 - **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**: Set wake-up alarms with repeat days and snooze, with no ads and no account.
 - **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**: Set work time, rest time and rounds, then start a clear countdown with a vibration at every change.
@@ -363,6 +365,27 @@ All 157 apps and tools. Click a category to open it.
 
 - **[Plain Daily Tasks](https://turhe123.github.io/plain-task-list/)**: A private to-do list with due dates and reminders, with no account and no ads.
 - **[Quick Note Pad](https://turhe123.github.io/quick-note-pad/)**: Write, search and keep notes on your phone with no account, no ads and no internet.
+
+</details>
+
+<details>
+<summary><b>Learning &amp; Focus</b> (1)</summary>
+
+- **[Simple Flash Cards](https://turhe123.github.io/simple-flash-cards/)**: Make decks of question and answer cards and quiz yourself offline, with no account or ads.
+
+</details>
+
+<details>
+<summary><b>Random &amp; Decisions</b> (1)</summary>
+
+- **[Coin And Dice](https://turhe123.github.io/coin-dice-roller/)**: Flip a coin or roll one to six dice with a single tap, with no ads and no internet.
+
+</details>
+
+<details>
+<summary><b>Text &amp; Writing</b> (1)</summary>
+
+- **[Word Count Pad](https://turhe123.github.io/plain-word-counter/)**: Type or paste text and see words, characters, sentences and reading time live, offline.
 
 </details>
 
