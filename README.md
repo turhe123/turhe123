@@ -1,13 +1,14 @@
 # Hi, I'm Or (Leo) Davidai Bachar
 
-I build free, open-source tools and give them away: native Mac utilities and private web tools that replace paid, ad-heavy or upload-based products. Everything is MIT licensed, has no accounts, no ads and no telemetry.
+I build free, open-source tools and give them away: native Mac utilities, private web tools and ad-free Android apps that replace paid, ad-heavy or upload-based products. Everything is MIT licensed, has no accounts, no ads and no telemetry.
 
-## Two collections
+## Three collections
 
 | | | |
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
+| 📱 **[1 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -20,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 141 apps and tools. Click a category to open it.
+All 142 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -314,6 +315,15 @@ All 141 apps and tools. Click a category to open it.
 <summary><b>Productivity &amp; Time</b> (1)</summary>
 
 - **[Unix Timestamp Converter](https://turhe123.github.io/unix-timestamp-converter/)**: Convert Unix timestamps to dates and back across time zones in your browser, with batch support.
+
+</details>
+
+### 📱 Android apps (1)
+
+<details>
+<summary><b>Health &amp; Habits</b> (1)</summary>
+
+- **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**: Tap to log each glass, see today's total against your goal, and get gentle reminders without ads.
 
 </details>
 
