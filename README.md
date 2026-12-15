@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[1 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[6 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 142 apps and tools. Click a category to open it.
+All 147 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,12 +318,35 @@ All 142 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (1)
+### 📱 Android apps (6)
 
 <details>
 <summary><b>Health &amp; Habits</b> (1)</summary>
 
 - **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**: Tap to log each glass, see today's total against your goal, and get gentle reminders without ads.
+
+</details>
+
+<details>
+<summary><b>Money &amp; Shopping</b> (2)</summary>
+
+- **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**: Type items, tick them off in the store, and clear what you bought, with no account and no ads.
+- **[Tip Bill Split](https://turhe123.github.io/tip-bill-split/)**: Enter the bill, pick a tip, split it between people and see what each person pays.
+
+</details>
+
+<details>
+<summary><b>Timers &amp; Clocks</b> (1)</summary>
+
+- **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**: Set work time, rest time and rounds, then start a clear countdown with a vibration at every change.
+
+</details>
+
+<details>
+<summary><b>Calculators &amp; Converters</b> (2)</summary>
+
+- **[Loan Payment Planner](https://turhe123.github.io/loan-payment-planner/)**: Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule.
+- **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**: Convert length, weight, temperature, volume and more instantly, offline and without ads.
 
 </details>
 
