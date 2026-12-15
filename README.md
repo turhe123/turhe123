@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[11 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[16 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 152 apps and tools. Click a category to open it.
+All 157 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,7 +318,7 @@ All 152 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (11)
+### 📱 Android apps (16)
 
 <details>
 <summary><b>Health &amp; Habits</b> (2)</summary>
@@ -329,27 +329,32 @@ All 152 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Money &amp; Shopping</b> (2)</summary>
+<summary><b>Money &amp; Shopping</b> (3)</summary>
 
 - **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**: Type items, tick them off in the store, and clear what you bought, with no account and no ads.
+- **[Simple Expense Log](https://turhe123.github.io/simple-spend-log/)**: Log what you spend each day, see this month's total by category, with no account and no ads.
 - **[Tip Bill Split](https://turhe123.github.io/tip-bill-split/)**: Enter the bill, pick a tip, split it between people and see what each person pays.
 
 </details>
 
 <details>
-<summary><b>Timers &amp; Clocks</b> (2)</summary>
+<summary><b>Timers &amp; Clocks</b> (4)</summary>
 
+- **[Kitchen Timers](https://turhe123.github.io/multi-kitchen-timers/)**: Run several named countdown timers at once and get an alert when each one finishes.
+- **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**: Set wake-up alarms with repeat days and snooze, with no ads and no account.
 - **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**: Set work time, rest time and rounds, then start a clear countdown with a vibration at every change.
 - **[Simple Lap Stopwatch](https://turhe123.github.io/simple-lap-stopwatch/)**: A big start and stop stopwatch with lap times, no ads and no permissions.
 
 </details>
 
 <details>
-<summary><b>Calculators &amp; Converters</b> (3)</summary>
+<summary><b>Calculators &amp; Converters</b> (5)</summary>
 
 - **[Easy Percent Calculator](https://turhe123.github.io/easy-percent-calc/)**: Answer the common percentage questions: percent of, what percent, increase and decrease.
+- **[Exact Age Calculator](https://turhe123.github.io/exact-age-calculator/)**: Enter a birth date and see exact age in years, months and days plus days to the next birthday.
 - **[Loan Payment Planner](https://turhe123.github.io/loan-payment-planner/)**: Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule.
 - **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**: Convert length, weight, temperature, volume and more instantly, offline and without ads.
+- **[Simple Calculator](https://turhe123.github.io/plain-calculator-history/)**: A clean everyday calculator with a saved history of your calculations, no ads.
 
 </details>
 
