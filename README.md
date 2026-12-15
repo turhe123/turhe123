@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[21 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[24 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 162 apps and tools. Click a category to open it.
+All 165 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,13 +318,14 @@ All 162 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (21)
+### 📱 Android apps (24)
 
 <details>
-<summary><b>Health &amp; Habits</b> (3)</summary>
+<summary><b>Health &amp; Habits</b> (4)</summary>
 
 - **[Daily Habit Streaks](https://turhe123.github.io/daily-habit-streaks/)**: Tick off your daily habits and watch your streak grow, with no account and no limit.
 - **[Daily Pill Reminder](https://turhe123.github.io/daily-pill-reminder/)**: Set daily medicine times, get a notification, and tick off each dose, all offline.
+- **[Simple Fasting Timer](https://turhe123.github.io/simple-fasting-timer/)**: Start a fast, watch the hours count up toward your goal, and keep a history, with no account or ads.
 - **[Water Drink Log](https://turhe123.github.io/daily-water-log/)**: Tap to log each glass, see today's total against your goal, and get gentle reminders without ads.
 
 </details>
@@ -376,9 +377,10 @@ All 162 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Random &amp; Decisions</b> (1)</summary>
+<summary><b>Random &amp; Decisions</b> (2)</summary>
 
 - **[Coin And Dice](https://turhe123.github.io/coin-dice-roller/)**: Flip a coin or roll one to six dice with a single tap, with no ads and no internet.
+- **[Simple Decision Wheel](https://turhe123.github.io/simple-decision-wheel/)**: List your choices, spin the wheel, and let it pick one for you, with no ads and no internet.
 
 </details>
 
@@ -386,6 +388,13 @@ All 162 apps and tools. Click a category to open it.
 <summary><b>Text &amp; Writing</b> (1)</summary>
 
 - **[Word Count Pad](https://turhe123.github.io/plain-word-counter/)**: Type or paste text and see words, characters, sentences and reading time live, offline.
+
+</details>
+
+<details>
+<summary><b>Everyday Tools</b> (1)</summary>
+
+- **[Easy Password Maker](https://turhe123.github.io/easy-password-maker/)**: Make strong random passwords with the length and character types you choose, then copy them, offline.
 
 </details>
 
