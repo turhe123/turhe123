@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[28 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[33 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 169 apps and tools. Click a category to open it.
+All 174 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,7 +318,7 @@ All 169 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (28)
+### 📱 Android apps (33)
 
 <details>
 <summary><b>Health &amp; Habits</b> (4)</summary>
@@ -341,7 +341,7 @@ All 169 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Timers &amp; Clocks</b> (6)</summary>
+<summary><b>Timers &amp; Clocks</b> (7)</summary>
 
 - **[Bedtime Calculator](https://turhe123.github.io/easy-bedtime-planner/)**: Pick a wake-up time to see good bedtimes, or a bedtime to see good wake-up times, based on sleep cycles.
 - **[Days Until Event](https://turhe123.github.io/days-until-event/)**: Add events like holidays or birthdays and see how many days are left, with no ads.
@@ -349,17 +349,20 @@ All 169 apps and tools. Click a category to open it.
 - **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**: Set wake-up alarms with repeat days and snooze, with no ads and no account.
 - **[Round Rest Timer](https://turhe123.github.io/round-rest-timer/)**: Set work time, rest time and rounds, then start a clear countdown with a vibration at every change.
 - **[Simple Lap Stopwatch](https://turhe123.github.io/simple-lap-stopwatch/)**: A big start and stop stopwatch with lap times, no ads and no permissions.
+- **[World Time Compare](https://turhe123.github.io/world-time-compare/)**: Add cities to see their current time side by side and slide the hour to plan a call across time zones.
 
 </details>
 
 <details>
-<summary><b>Calculators &amp; Converters</b> (6)</summary>
+<summary><b>Calculators &amp; Converters</b> (8)</summary>
 
 - **[Easy Percent Calculator](https://turhe123.github.io/easy-percent-calc/)**: Answer the common percentage questions: percent of, what percent, increase and decrease.
 - **[Exact Age Calculator](https://turhe123.github.io/exact-age-calculator/)**: Enter a birth date and see exact age in years, months and days plus days to the next birthday.
 - **[Loan Payment Planner](https://turhe123.github.io/loan-payment-planner/)**: Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule.
+- **[Pay Rate Converter](https://turhe123.github.io/pay-rate-converter/)**: Turn an hourly wage into daily, weekly, monthly and yearly pay, or a salary into an hourly rate.
 - **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**: Convert length, weight, temperature, volume and more instantly, offline and without ads.
 - **[Sale Price Calculator](https://turhe123.github.io/quick-sale-price/)**: Enter a price and a discount percent to see the sale price and exactly how much you save.
+- **[Savings Growth Calc](https://turhe123.github.io/savings-growth-calc/)**: See how savings grow with interest and monthly deposits, with a year-by-year table and no ads.
 - **[Simple Calculator](https://turhe123.github.io/plain-calculator-history/)**: A clean everyday calculator with a saved history of your calculations, no ads.
 
 </details>
@@ -374,16 +377,18 @@ All 169 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Learning &amp; Focus</b> (1)</summary>
+<summary><b>Learning &amp; Focus</b> (2)</summary>
 
+- **[Easy GPA Calc](https://turhe123.github.io/plain-gpa-calc/)**: Enter courses with grades and credits to see your semester and overall GPA, offline and ad-free.
 - **[Simple Flash Cards](https://turhe123.github.io/simple-flash-cards/)**: Make decks of question and answer cards and quiz yourself offline, with no account or ads.
 
 </details>
 
 <details>
-<summary><b>Random &amp; Decisions</b> (2)</summary>
+<summary><b>Random &amp; Decisions</b> (3)</summary>
 
 - **[Coin And Dice](https://turhe123.github.io/coin-dice-roller/)**: Flip a coin or roll one to six dice with a single tap, with no ads and no internet.
+- **[Random Number Picker](https://turhe123.github.io/random-number-picker/)**: Pick random numbers in any range, with or without repeats, with one tap and no ads.
 - **[Simple Decision Wheel](https://turhe123.github.io/simple-decision-wheel/)**: List your choices, spin the wheel, and let it pick one for you, with no ads and no internet.
 
 </details>
