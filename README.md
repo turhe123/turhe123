@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[38 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[43 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 179 apps and tools. Click a category to open it.
+All 184 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,7 +318,7 @@ All 179 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (38)
+### 📱 Android apps (43)
 
 <details>
 <summary><b>Health &amp; Habits</b> (5)</summary>
@@ -332,8 +332,9 @@ All 179 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Money &amp; Shopping</b> (6)</summary>
+<summary><b>Money &amp; Shopping</b> (7)</summary>
 
+- **[Better Buy Compare](https://turhe123.github.io/better-buy-compare/)**: Enter price and size of two or more products to see which one is cheaper per unit.
 - **[Car Fuel Log](https://turhe123.github.io/car-fuel-log/)**: Log each fill-up and see your fuel economy and monthly fuel cost, with no ads or account.
 - **[Money Owed List](https://turhe123.github.io/money-owed-ledger/)**: Track who owes you and who you owe, record payments, and see what is left, with no ads.
 - **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**: Type items, tick them off in the store, and clear what you bought, with no account and no ads.
@@ -371,11 +372,13 @@ All 179 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Notes &amp; Lists</b> (3)</summary>
+<summary><b>Notes &amp; Lists</b> (5)</summary>
 
 - **[Plain Daily Tasks](https://turhe123.github.io/plain-task-list/)**: A private to-do list with due dates and reminders, with no account and no ads.
+- **[Plain Recipe Box](https://turhe123.github.io/plain-recipe-box/)**: Save your own recipes with ingredients and steps, search them fast, and keep them offline with no ads.
 - **[Private Day Journal](https://turhe123.github.io/private-day-journal/)**: Write one diary entry per day and flip back through past days, private and offline.
 - **[Quick Note Pad](https://turhe123.github.io/quick-note-pad/)**: Write, search and keep notes on your phone with no account, no ads and no internet.
+- **[Trip Packing List](https://turhe123.github.io/trip-packing-list/)**: Make a packing checklist for each trip, tick items as they go in the bag, and reuse lists next time.
 
 </details>
 
@@ -398,17 +401,19 @@ All 179 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Text &amp; Writing</b> (1)</summary>
+<summary><b>Text &amp; Writing</b> (2)</summary>
 
+- **[Easy Text Case](https://turhe123.github.io/easy-text-case/)**: Paste text and switch it to upper, lower, title or sentence case with one tap, then copy it.
 - **[Word Count Pad](https://turhe123.github.io/plain-word-counter/)**: Type or paste text and see words, characters, sentences and reading time live, offline.
 
 </details>
 
 <details>
-<summary><b>Everyday Tools</b> (2)</summary>
+<summary><b>Everyday Tools</b> (3)</summary>
 
 - **[Easy Password Maker](https://turhe123.github.io/easy-password-maker/)**: Make strong random passwords with the length and character types you choose, then copy them, offline.
 - **[Game Score Keeper](https://turhe123.github.io/game-score-keeper/)**: Keep score for card games, board games and sports with big plus and minus buttons, no ads.
+- **[Simple Meal Week](https://turhe123.github.io/simple-meal-week/)**: Plan what to eat for each day of the week by typing meals into breakfast, lunch and dinner slots.
 
 </details>
 
