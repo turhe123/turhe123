@@ -8,7 +8,7 @@ I build free, open-source tools and give them away: native Mac utilities, privat
 |---|---|---|
 | 🖥️ **[100 free Mac apps](https://turhe123.github.io/mac-apps/)** | Menu bar utilities, clipboard managers, window managers, system monitors, audio tools. Native Swift and SwiftUI, macOS 14+. | [catalog on GitHub](https://github.com/turhe123/mac-apps) |
 | 🌐 **[41 free web tools that run in your browser](https://turhe123.github.io/web-tools/)** | PDF, image, developer, data, text and audio tools. Nothing is uploaded, works offline, installable as apps. | [catalog on GitHub](https://github.com/turhe123/web-tools) |
-| 📱 **[24 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
+| 📱 **[28 free Android apps](https://turhe123.github.io/android-apps/)** | Small everyday apps with no ads, no trackers and no internet permission. Kotlin and Jetpack Compose. | [catalog on GitHub](https://github.com/turhe123/android-apps) |
 
 Each app and tool is a free alternative to a paid product you may already know, with its own repo, landing page, screenshots and tests.
 
@@ -21,7 +21,7 @@ Each app and tool is a free alternative to a paid product you may already know, 
 
 ## Everything, by category
 
-All 165 apps and tools. Click a category to open it.
+All 169 apps and tools. Click a category to open it.
 
 ### 🖥️ Mac apps (100)
 
@@ -318,7 +318,7 @@ All 165 apps and tools. Click a category to open it.
 
 </details>
 
-### 📱 Android apps (24)
+### 📱 Android apps (28)
 
 <details>
 <summary><b>Health &amp; Habits</b> (4)</summary>
@@ -331,17 +331,19 @@ All 165 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Money &amp; Shopping</b> (3)</summary>
+<summary><b>Money &amp; Shopping</b> (4)</summary>
 
 - **[Plain Shopping List](https://turhe123.github.io/plain-shopping-list/)**: Type items, tick them off in the store, and clear what you bought, with no account and no ads.
 - **[Simple Expense Log](https://turhe123.github.io/simple-spend-log/)**: Log what you spend each day, see this month's total by category, with no account and no ads.
+- **[Subscription List](https://turhe123.github.io/simple-subscription-list/)**: List every subscription you pay for and see your monthly and yearly total at a glance.
 - **[Tip Bill Split](https://turhe123.github.io/tip-bill-split/)**: Enter the bill, pick a tip, split it between people and see what each person pays.
 
 </details>
 
 <details>
-<summary><b>Timers &amp; Clocks</b> (5)</summary>
+<summary><b>Timers &amp; Clocks</b> (6)</summary>
 
+- **[Bedtime Calculator](https://turhe123.github.io/easy-bedtime-planner/)**: Pick a wake-up time to see good bedtimes, or a bedtime to see good wake-up times, based on sleep cycles.
 - **[Days Until Event](https://turhe123.github.io/days-until-event/)**: Add events like holidays or birthdays and see how many days are left, with no ads.
 - **[Kitchen Timers](https://turhe123.github.io/multi-kitchen-timers/)**: Run several named countdown timers at once and get an alert when each one finishes.
 - **[Plain Alarm Clock](https://turhe123.github.io/plain-alarm-clock/)**: Set wake-up alarms with repeat days and snooze, with no ads and no account.
@@ -351,20 +353,22 @@ All 165 apps and tools. Click a category to open it.
 </details>
 
 <details>
-<summary><b>Calculators &amp; Converters</b> (5)</summary>
+<summary><b>Calculators &amp; Converters</b> (6)</summary>
 
 - **[Easy Percent Calculator](https://turhe123.github.io/easy-percent-calc/)**: Answer the common percentage questions: percent of, what percent, increase and decrease.
 - **[Exact Age Calculator](https://turhe123.github.io/exact-age-calculator/)**: Enter a birth date and see exact age in years, months and days plus days to the next birthday.
 - **[Loan Payment Planner](https://turhe123.github.io/loan-payment-planner/)**: Enter loan amount, rate and years to see the monthly payment, total interest and a payment schedule.
 - **[Quick Unit Convert](https://turhe123.github.io/quick-unit-convert/)**: Convert length, weight, temperature, volume and more instantly, offline and without ads.
+- **[Sale Price Calculator](https://turhe123.github.io/quick-sale-price/)**: Enter a price and a discount percent to see the sale price and exactly how much you save.
 - **[Simple Calculator](https://turhe123.github.io/plain-calculator-history/)**: A clean everyday calculator with a saved history of your calculations, no ads.
 
 </details>
 
 <details>
-<summary><b>Notes &amp; Lists</b> (2)</summary>
+<summary><b>Notes &amp; Lists</b> (3)</summary>
 
 - **[Plain Daily Tasks](https://turhe123.github.io/plain-task-list/)**: A private to-do list with due dates and reminders, with no account and no ads.
+- **[Private Day Journal](https://turhe123.github.io/private-day-journal/)**: Write one diary entry per day and flip back through past days, private and offline.
 - **[Quick Note Pad](https://turhe123.github.io/quick-note-pad/)**: Write, search and keep notes on your phone with no account, no ads and no internet.
 
 </details>
